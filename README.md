@@ -83,6 +83,9 @@ build.cmd
 
 Output: `reLoadISO.exe` (asks for administrator rights at launch). `set OUTEXE=other.exe` builds under another name.
 
+## Support Me
+https://ko-fi.com/mwixys
+
 ## License
 
 GNU GPL v3 or later, the same as Rufus. See [LICENSE](LICENSE) and `rufus-master/LICENSE.txt`.
