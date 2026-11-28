@@ -6,8 +6,7 @@ reLoad ISO takes exactly **8 GB** from a drive you pick (C:, D:, … any fixed N
 into a FAT32 partition labelled `RELOADISO`, writes an ISO to it with the **Rufus engine**, and adds a one-time
 UEFI boot entry. Restart, and your PC boots the ISO (Windows Setup, a Linux installer, …) from the internal disk.
 
-It's a native C++/Win32 app plus Rufus' C engine, compiled into one ~2.8 MB `.exe`. There's no runtime, and no
-Python, JS, .NET or web view. The window has a fixed size, a dark UI, is DPI-aware, supports drag-and-drop, and
+It's a native C++/Win32 app plus Rufus' C engine, compiled into one ~2.8 MB `.exe`. Supports drag-and-drop, and
 shows progress on the taskbar.
 
 ## The Rufus engine inside
