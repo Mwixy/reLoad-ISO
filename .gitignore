@@ -3,3 +3,4 @@ build/
 *.o
 *.res
 rufus-master/.vs/
+dist/
