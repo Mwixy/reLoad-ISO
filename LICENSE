@@ -1,0 +1,21 @@
+reLoad ISO
+Copyright (C) 2026 reLoad ISO contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/gpl-3.0.txt>.
+
+Before distributing binaries, place the full GPL-3.0 text in a file named COPYING
+next to this one (https://www.gnu.org/licenses/gpl-3.0.txt).
+
+reLoad ISO follows techniques used by Rufus, Copyright (C) Pete Batard,
+https://github.com/pbatard/rufus, licensed under the GNU GPL v3.
