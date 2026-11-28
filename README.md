@@ -125,7 +125,7 @@ To build under another name: `$env:OUTEXE="other.exe"; .\build.cmd`.
 | [`tools/`](tools) | Rufus engine build script, icon generator |
 
 ## Support Me
-ko-fi.com/mwixys
+https://ko-fi.com/mwixys
 
 ## Credits and license
 
