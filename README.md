@@ -124,6 +124,9 @@ To build under another name: `$env:OUTEXE="other.exe"; .\build.cmd`.
 | [`res/`](res) | Icon, manifest, version info, Rufus resource table |
 | [`tools/`](tools) | Rufus engine build script, icon generator |
 
+## Support Me
+ko-fi.com/mwixys
+
 ## Credits and license
 
 reLoad ISO is powered by the [Rufus](https://github.com/pbatard/rufus) engine, © Pete Batard and contributors.
